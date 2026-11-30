@@ -276,10 +276,11 @@
       "slot": "023",
       "bundle_id": "com.enludus.daily.023",
       "status": "requested",
-      "repo": null,
-      "date": null,
-      "issue": null,
-      "note": "2026-11-29 監督が足した（022 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。"
+      "repo": "enludus-daily/app-20261130-dry-by-five",
+      "date": "2026-11-30",
+      "issue": 68,
+      "note": "2026-11-29 監督が足した（022 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-11-30 ほしもの日和（タワーディフェンス × 洗濯物干し、#68）を作り始めた。App が足されるまでは CI までで止める。",
+      "app_name": "ほしもの日和：洗濯物を守れ / Dry by Five: Laundry Defense"
     },
     {
       "slot": "024",
