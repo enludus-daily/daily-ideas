@@ -290,6 +290,15 @@
       "date": null,
       "issue": null,
       "note": "2026-11-30 監督が足した（023 まで使い切る見込みのため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。"
+    },
+    {
+      "slot": "025",
+      "bundle_id": "com.enludus.daily.025",
+      "status": "requested",
+      "repo": null,
+      "date": null,
+      "issue": null,
+      "note": "2026-12-01 監督が足した（024 まで使い切る見込みのため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。"
     }
   ]
 }
