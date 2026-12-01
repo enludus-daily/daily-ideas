@@ -289,7 +289,7 @@
       "repo": "enludus-daily/app-20261201-fish-hand",
       "date": "2026-12-01",
       "issue": 70,
-      "note": "2026-11-30 監督が足した（023 まで使い切る見込みのため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-01 釣りポーカー（ポーカーの役 × 釣り、#70）を作り始めた。App Store Connect の App が本人によって足されるのを待っている。足したら status を testflight 待ちにして、products → TestFlight → metadata を出す。",
+      "note": "2026-11-30 監督が足した（023 まで使い切る見込みのため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-01 釣りポーカー（ポーカーの役 × 釣り、#70）を作り始めた。App Store Connect の App が本人によって足されるのを待っている。足したら status を testflight 待ちにして、products → TestFlight → metadata を出す。 CI 通過（run 46684619630。最新 run 46713150395 は Duo 通過・普通の iPhone は UI テストのゆらぎで再実行中）。TestFlight・products・metadata は App が足されてから。",
       "app_name": "ゆうやけ釣りポーカー / Fish Hand: Dusk Lake Poker"
     },
     {
