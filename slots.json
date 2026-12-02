@@ -299,7 +299,7 @@
       "repo": "enludus-daily/app-20261202-twig-nest",
       "date": "2026-12-02",
       "issue": 72,
-      "note": "2026-12-01 監督が足した（024 まで使い切る見込みのため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-02 こえだの巣（積み上げ × 鳥の巣づくり、#72）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。",
+      "note": "2026-12-01 監督が足した（024 まで使い切る見込みのため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-02 こえだの巣（積み上げ × 鳥の巣づくり、#72）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。 CI 通過（run 46932246243）。TestFlight・products・metadata は App が足されてから。",
       "app_name": "こえだの巣：嵐の夜をこえて / Twig Nest: Stormy Nights"
     },
     {
