@@ -306,10 +306,11 @@
       "slot": "026",
       "bundle_id": "com.enludus.daily.026",
       "status": "requested",
-      "repo": null,
-      "date": null,
-      "issue": null,
-      "note": "2026-12-03 監督が足した（025 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。"
+      "repo": "enludus-daily/app-20261203-scent-sort",
+      "date": "2026-12-03",
+      "issue": 74,
+      "note": "2026-12-03 監督が足した（025 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-03 香りの注ぎ分け（色水ソート × 調香、#74）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。",
+      "app_name": "（仮）香りの注ぎ分け"
     }
   ]
 }
