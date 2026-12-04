@@ -316,10 +316,11 @@
       "slot": "027",
       "bundle_id": "com.enludus.daily.027",
       "status": "requested",
-      "repo": null,
-      "date": null,
-      "issue": null,
-      "note": "2026-12-04 監督が足した（026 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。"
+      "repo": "enludus-daily/app-20261204-spring-pipes",
+      "date": "2026-12-04",
+      "issue": 76,
+      "note": "2026-12-04 監督が足した（026 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-04 配管パズル × 動物の湯（#76）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。",
+      "app_name": "ゆけむり配管 / Warm Pipes"
     }
   ]
 }
