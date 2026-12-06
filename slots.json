@@ -341,6 +341,15 @@
       "issue": 82,
       "note": "2026-12-06 監督が足した（028 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-06 風 × 渡り鳥（#82）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。 CI 通過（run 47666197505）。TestFlight・products・metadata は App が足されてから。",
       "app_name": "わたりかぜ：風で渡り鳥を南へ / Flockwind: Migration Puzzle"
+    },
+    {
+      "slot": "030",
+      "bundle_id": "com.enludus.daily.030",
+      "status": "requested",
+      "repo": null,
+      "date": null,
+      "issue": null,
+      "note": "2026-12-07 監督が足した（029 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。"
     }
   ]
 }
