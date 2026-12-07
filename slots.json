@@ -349,7 +349,8 @@
       "repo": "enludus-daily/app-20261207-spice-shelf",
       "date": "2026-12-07",
       "issue": 85,
-      "note": "2026-12-07 監督が足した（029 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-07 調味料当て（言葉当て × 料理、#85）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。"
+      "note": "2026-12-07 監督が足した（029 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-07 調味料当て（言葉当て × 料理、#85）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。 CI 通過（run 47881559202）。TestFlight・products・metadata は App が足されてから。",
+      "app_name": "かくし味：毎日の調味料当て / Secret Spice: Daily Dish Quiz"
     },
     {
       "slot": "031",
