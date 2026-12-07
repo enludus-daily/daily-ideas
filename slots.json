@@ -350,6 +350,15 @@
       "date": "2026-12-07",
       "issue": 85,
       "note": "2026-12-07 監督が足した（029 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-07 調味料当て（言葉当て × 料理、#85）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。"
+    },
+    {
+      "slot": "031",
+      "bundle_id": "com.enludus.daily.031",
+      "status": "requested",
+      "repo": null,
+      "date": null,
+      "issue": null,
+      "note": "2026-12-08 監督が足した（030 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。"
     }
   ]
 }
