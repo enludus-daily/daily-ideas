@@ -359,7 +359,7 @@
       "repo": "enludus-daily/app-20261208-cross-stitch",
       "date": "2026-12-08",
       "issue": 87,
-      "note": "2026-12-08 監督が足した（030 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-08 ひと針ロジック（お絵かきロジック × 刺繍、#87）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。",
+      "note": "2026-12-08 監督が足した（030 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-08 ひと針ロジック（お絵かきロジック × 刺繍、#87）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。 CI 通過（run 48081556049）。TestFlight・products・metadata は App が足されてから。",
       "app_name": "ひと針ロジック：数字で縫う刺繍 / Stitch Logic: Cross-Stitch Puzzles"
     }
   ]
