@@ -369,7 +369,7 @@
       "repo": "enludus-daily/app-20261209-bell-dominoes",
       "date": "2026-12-09",
       "issue": 89,
-      "note": "2026-12-09 監督が足した（031 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-09 ドミノ倒し × 鐘の塔（#89）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。",
+      "note": "2026-12-09 監督が足した（031 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-09 ドミノ倒し × 鐘の塔（#89）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。 CI 通過（build-test run 48334585016・test-extra run 48324645927）。TestFlight・products・metadata は App が足されてから。",
       "app_name": "鐘の塔ドミノ / Belltower Dominoes"
     }
   ]
