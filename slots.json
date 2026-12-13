@@ -399,7 +399,7 @@
       "repo": "enludus-daily/app-20261213-hotpot-curling",
       "date": "2026-12-13",
       "issue": 98,
-      "note": "2026-12-13 監督が足した（034 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-13 なべカーリング（カーリング × 鍋料理、#98）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。",
+      "note": "2026-12-13 監督が足した（034 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-13 なべカーリング（カーリング × 鍋料理、#98）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。 CI 通過（run 49124571589）。TestFlight・products・metadata は App が足されてから。",
       "app_name": "なべカーリング / Hot Pot Curling"
     }
   ]
