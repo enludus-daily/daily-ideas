@@ -396,10 +396,11 @@
       "slot": "035",
       "bundle_id": "com.enludus.daily.035",
       "status": "requested",
-      "repo": null,
-      "date": null,
-      "issue": null,
-      "note": "2026-12-13 監督が足した（034 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。"
+      "repo": "enludus-daily/app-20261213-hotpot-curling",
+      "date": "2026-12-13",
+      "issue": 98,
+      "note": "2026-12-13 監督が足した（034 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-13 なべカーリング（カーリング × 鍋料理、#98）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。",
+      "app_name": "なべカーリング / Hot Pot Curling"
     }
   ]
 }
