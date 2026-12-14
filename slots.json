@@ -411,6 +411,12 @@
       "date": "2026-12-14",
       "issue": 101,
       "app_name": "しのび足の配達 / Tiptoe Gifts"
+    },
+    {
+      "slot": "037",
+      "bundle_id": "com.enludus.daily.037",
+      "status": "requested",
+      "note": "2026-12-15 監督が足した（036 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。"
     }
   ]
 }
