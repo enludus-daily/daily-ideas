@@ -416,7 +416,11 @@
       "slot": "037",
       "bundle_id": "com.enludus.daily.037",
       "status": "requested",
-      "note": "2026-12-15 監督が足した（036 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。"
+      "note": "2026-12-15 監督が足した（036 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-15 ゆきがっせん作戦（予告を読むターン制タクティクス × 雪合戦、#104）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。",
+      "repo": "enludus-daily/app-20261215-snowball-tactics",
+      "date": "2026-12-15",
+      "issue": 104,
+      "app_name": "ゆきがっせん作戦 / Snowball Tactics"
     }
   ]
 }
