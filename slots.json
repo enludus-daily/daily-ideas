@@ -421,6 +421,12 @@
       "date": "2026-12-15",
       "issue": 104,
       "app_name": "ゆきがっせん作戦 / Snowball Tactics"
+    },
+    {
+      "slot": "038",
+      "bundle_id": "com.enludus.daily.038",
+      "status": "requested",
+      "note": "2026-12-16 監督が足した（037 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。"
     }
   ]
 }
