@@ -431,6 +431,12 @@
       "date": "2026-12-16",
       "issue": 107,
       "app_name": "雪山のぼりソリティア / Summit Solitaire"
+    },
+    {
+      "slot": "039",
+      "bundle_id": "com.enludus.daily.039",
+      "status": "requested",
+      "note": "2026-12-17 監督が足した（038 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。"
     }
   ]
 }
