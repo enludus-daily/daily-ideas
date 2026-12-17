@@ -441,6 +441,12 @@
       "date": "2026-12-17",
       "issue": 109,
       "app_name": "あいぞめ広げ / Indigo Spread"
+    },
+    {
+      "slot": "040",
+      "bundle_id": "com.enludus.daily.040",
+      "status": "requested",
+      "note": "2026-12-18 監督が足した（039 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。"
     }
   ]
 }
