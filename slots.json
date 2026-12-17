@@ -436,7 +436,7 @@
       "slot": "039",
       "bundle_id": "com.enludus.daily.039",
       "status": "requested",
-      "note": "2026-12-17 監督が足した（038 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-17 あいぞめ広げ（色を広げるフラッド塗り × 藍染めの工房、#109）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。",
+      "note": "2026-12-17 監督が足した（038 まで使い切ったため）。本人が App Store Connect に App を足すまでは、作業は CI までで止める。足したら free にする。 2026-12-17 あいぞめ広げ（色を広げるフラッド塗り × 藍染めの工房、#109）を作り始めた。App Store Connect の App が足されるまでは CI までで止める。 CI 通過（run 50069959881）。TestFlight・products・metadata は App が足されてから。",
       "repo": "enludus-daily/app-20261217-indigo-spread",
       "date": "2026-12-17",
       "issue": 109,
